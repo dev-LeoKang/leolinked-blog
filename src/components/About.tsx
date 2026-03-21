@@ -44,8 +44,8 @@ export default function About() {
       {/* Text */}
       <div className="md:col-span-2">
         <div className="space-y-3 text-sm leading-relaxed text-neutral-700 dark:text-neutral-400">
-          {about.summary.map((line) => (
-            <p key={line}>{line}</p>
+          {about.summary.map((line, i) => (
+            <p key={i}>{line}</p>
           ))}
         </div>
 

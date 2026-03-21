@@ -29,11 +29,3 @@ export function Section({ id, title, subtitle, children, variant = "default" }: 
   );
 }
 
-// 하위 호환성 유지
-export function SectionA(props: Omit<SectionProps, "variant">) {
-  return <Section {...props} variant="default" />;
-}
-
-export function SectionB(props: Omit<SectionProps, "variant">) {
-  return <Section {...props} variant="muted" />;
-}
