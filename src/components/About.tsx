@@ -5,7 +5,7 @@ export default function About() {
     <div className="grid gap-6 md:grid-cols-3">
       {/* Profile photo */}
       <div className="md:col-span-1">
-        <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-50">
+        <div className="overflow-hidden rounded-2xl border border-neutral-200 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-800">
           <div className="aspect-auto w-full">
             <img
               src="/images/me.jpeg"
@@ -18,30 +18,30 @@ export default function About() {
 
       {/* Text */}
       <div className="md:col-span-2">
-        <div className="space-y-3 text-sm leading-relaxed text-neutral-700">
+        <div className="space-y-3 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
           {about.summary.map((line) => (
             <p key={line}>{line}</p>
           ))}
         </div>
 
-        <div className="mt-6 rounded-xl border border-neutral-200 p-5">
+        <div className="mt-6 rounded-xl border border-neutral-200 dark:border-neutral-700 p-5">
           <dl className="space-y-4">
             {about.highlights.map((h) => (
               <div key={h.k} className="grid grid-cols-3 gap-3">
-                <dt className="text-xs font-semibold text-neutral-500">{h.k}</dt>
-                <dd className="col-span-2 text-sm text-neutral-800">{h.v}</dd>
+                <dt className="text-xs font-semibold text-neutral-500 dark:text-neutral-400">{h.k}</dt>
+                <dd className="col-span-2 text-sm text-neutral-800 dark:text-neutral-200">{h.v}</dd>
               </div>
             ))}
           </dl>
         </div>
 
         <div className="mt-6">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-400">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-neutral-400 dark:text-neutral-500">
             Contact
           </p>
           <div className="flex flex-wrap gap-3">
             <a
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 bg-white text-neutral-700 shadow-sm transition hover:bg-neutral-50"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 shadow-sm transition hover:bg-neutral-50 dark:hover:bg-neutral-700"
               href="https://github.com/dev-LeoKang"
               target="_blank"
               rel="noreferrer"
@@ -57,7 +57,7 @@ export default function About() {
               </svg>
             </a>
             <a
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 bg-white text-sky-700 shadow-sm transition hover:bg-sky-50"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-800 text-sky-700 dark:text-sky-400 shadow-sm transition hover:bg-sky-50 dark:hover:bg-neutral-700"
               href="https://www.linkedin.com/in/leoKang-85511122b"
               target="_blank"
               rel="noreferrer"
@@ -73,7 +73,7 @@ export default function About() {
               </svg>
             </a>
             <a
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 bg-white text-pink-600 shadow-sm transition hover:bg-pink-50"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-800 text-pink-600 dark:text-pink-400 shadow-sm transition hover:bg-pink-50 dark:hover:bg-neutral-700"
               href="https://www.instagram.com/h9._.k/"
               target="_blank"
               rel="noreferrer"
