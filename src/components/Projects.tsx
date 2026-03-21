@@ -10,7 +10,7 @@ export default function Projects() {
           className="group rounded-xl border border-neutral-200 dark:border-neutral-700 p-5 hover:border-neutral-300 dark:hover:border-neutral-600 hover:bg-neutral-50 dark:hover:bg-neutral-800"
         >
           <div className="flex items-start justify-between gap-4">
-            <h3 className="text-base font-semibold group-hover:underline">
+            <h3 className="text-base font-semibold group-hover:underline text-neutral-900 dark:text-neutral-100">
               {p.name}
             </h3>
             <span className="text-xs text-neutral-400 dark:text-neutral-500">↗</span>

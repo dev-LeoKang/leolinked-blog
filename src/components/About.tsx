@@ -43,7 +43,7 @@ export default function About() {
 
       {/* Text */}
       <div className="md:col-span-2">
-        <div className="space-y-3 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
+        <div className="space-y-3 text-sm leading-relaxed text-neutral-700 dark:text-neutral-400">
           {about.summary.map((line) => (
             <p key={line}>{line}</p>
           ))}
@@ -54,7 +54,7 @@ export default function About() {
             {about.highlights.map((h) => (
               <div key={h.k} className="grid grid-cols-3 gap-3">
                 <dt className="text-xs font-semibold text-neutral-500 dark:text-neutral-400">{h.k}</dt>
-                <dd className="col-span-2 text-sm text-neutral-800 dark:text-neutral-200">{h.v}</dd>
+                <dd className="col-span-2 text-sm text-neutral-800 dark:text-neutral-300">{h.v}</dd>
               </div>
             ))}
           </dl>

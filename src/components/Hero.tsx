@@ -15,7 +15,7 @@ export default function Hero() {
       <div className="relative">
         <div className="mx-auto w-full max-w-5xl px-6 py-20">
           <p className="text-sm text-neutral-600 dark:text-neutral-400">{profile.englishName}</p>
-          <h1 className="mt-3 text-4xl font-bold tracking-tight md:text-5xl">
+          <h1 className="mt-3 text-4xl font-bold tracking-tight md:text-5xl text-neutral-900 dark:text-white">
             {profile.headline}
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-neutral-800 dark:text-neutral-200 whitespace-pre-line">
