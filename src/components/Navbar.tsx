@@ -1,10 +1,5 @@
 import ThemeToggle from "./ThemeToggle";
-
-const links = [
-  { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
-  { label: "Stack", href: "#tech" }
-];
+import { navLinks } from "@/data/profile";
 
 export default function Navbar() {
   return (
@@ -15,7 +10,7 @@ export default function Navbar() {
         </a>
 
         <nav className="flex items-center gap-4">
-          {links.map((l) => (
+          {navLinks.map((l) => (
             <a
               key={l.href}
               href={l.href}

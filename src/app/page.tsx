@@ -4,6 +4,7 @@ import Projects from "@/components/Projects";
 import TechStack from "@/components/TechStack";
 import Navbar from "@/components/Navbar";
 import About from "@/components/About";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -29,6 +30,7 @@ export default function Home() {
       >
         <TechStack />
       </SectionA>
+      <Footer />
     </main>
   );
 }
