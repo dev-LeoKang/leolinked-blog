@@ -25,7 +25,7 @@ export default function ThemeToggle() {
     <button
       onClick={toggle}
       aria-label="테마 전환"
-      className="flex h-8 w-8 items-center justify-center rounded-full text-white transition hover:bg-white/10"
+      className="flex h-8 w-8 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 dark:text-white dark:hover:bg-white/10"
     >
       {dark ? (
         <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">

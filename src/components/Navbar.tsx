@@ -8,9 +8,9 @@ const links = [
 
 export default function Navbar() {
   return (
-    <div className="sticky top-0 z-50 border-b border-neutral-800 bg-black/80 backdrop-blur">
+    <div className="sticky top-0 z-50 border-b border-neutral-200 bg-white/80 backdrop-blur dark:border-neutral-800 dark:bg-black/80">
       <div className="mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-3">
-        <a href="#" className="text-sm font-semibold tracking-tight text-white">
+        <a href="#" className="text-sm font-semibold tracking-tight text-neutral-900 dark:text-white">
           Portfolio
         </a>
 
@@ -19,7 +19,7 @@ export default function Navbar() {
             <a
               key={l.href}
               href={l.href}
-              className="text-sm text-white hover:text-gray-300"
+              className="text-sm text-neutral-700 hover:text-neutral-900 dark:text-white dark:hover:text-gray-300"
             >
               {l.label}
             </a>
