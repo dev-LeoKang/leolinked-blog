@@ -1,38 +1,44 @@
 # leolinked-blog
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+개인 포트폴리오 사이트. Next.js App Router 기반의 정적 사이트로 빌드됩니다.
 
-## Getting Started
+## Tech Stack
 
-First, run the development server:
+- **Framework**: Next.js 16 (App Router, Static Export)
+- **Language**: TypeScript 5 (strict mode)
+- **Styling**: Tailwind CSS 4
+- **Runtime**: Node.js
+
+## 로컬 개발
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`http://localhost:3000` 에서 확인.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 빌드
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+빌드 결과물은 `/out` 디렉토리에 생성됩니다 (`output: "export"` 설정).
 
-To learn more about Next.js, take a look at the following resources:
+## 콘텐츠 수정
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+콘텐츠는 `src/data/` 아래 데이터 파일로 관리합니다.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| 파일 | 내용 |
+|------|------|
+| `src/data/profile.ts` | 이름, 직함, 내비게이션/소셜 링크 |
+| `src/data/about.ts` | 자기소개 요약, 하이라이트 항목 |
+| `src/data/projects.ts` | 프로젝트 목록 |
+| `src/data/techstack.ts` | 기술 스택 및 숙련도 |
 
-## Deploy on Vercel
+## 기타
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint   # ESLint 검사
+```
